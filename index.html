@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/base.css?v=1798448966">
+<link rel="stylesheet" href="assets/base.css?v=1798449446">
 <script>(function(){var t=localStorage.getItem('hdl-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);})();</script>
 <script defer src="https://rybbit.aicorelab.in/api/script.js" data-site-id="4"></script>
 <script defer src="https://umami.aicorelab.in/script.js" data-website-id="f1bac789-1f94-41b4-9701-799dd778fb91"></script>
@@ -72,8 +72,8 @@
         <div class="case-row"><span>UPI number</span><strong class="bad">···· 8477</strong></div>
         <div class="case-row"><span>Support line</span><strong>1800 1600</strong></div>
         <div class="case-row"><span>Decline alerts</span><strong>6</strong></div>
-        <div class="case-row"><span>Merchant failures</span><strong>2</strong></div>
-        <div class="case-row"><span>Evidence items</span><strong>10</strong></div>
+        <div class="case-row"><span>Merchant failures</span><strong>3</strong></div>
+        <div class="case-row"><span>Evidence items</span><strong>13</strong></div>
         <p class="case-foot">Everything here comes from HDFC's own emails, merchant receipts, or the device screenshots attached below. No claim is made beyond the record.</p>
       </aside>
     </div>
@@ -92,7 +92,7 @@
       </div>
     </div>
     <div class="issue-body">
-      <div class="prose reveal"><p>The pattern is consistent: enter the card on a merchant&#x27;s checkout page, submit, and the payment fails. No OTP challenge arrives. No authorisation completes. An HDFC alert follows, saying the transaction “could not be completed” because it was “declined due to technical reasons”.</p><p>Two merchants have recorded payment attempts on this card failing from their side. Command Code, billed through Stripe, sent “We were unable to charge your Visa ending in 0480” — twice, one minute apart, on 31 October. Its own checkout page returned the plainer message: “Your card has been declined.” ChatGPT showed the Plus renewal failing on the same card on 23 November: “Plus plan failed to renew”, the saved Visa marked “Needs update”, ₹1,999.00 due.</p><p>Only one alert in the mailbox named anything specific: on 2 November it blamed “incorrect CVV or Expiry Date” for a saved card that had not changed. Every alert copied into this record blames “technical reasons”. Six weeks separate the first alert from the last, and the wording has not improved.</p><div class="asks reveal"><h4>What would fix it</h4><ol><li>A decline reason code for each failed authorisation (not “technical reasons”).</li><li>Confirmation that online / international e-commerce is enabled on card 0480.</li><li>A written statement of what changed on the account in October 2026.</li><li>A working card, or an honest statement that this card cannot be used online.</li></ol></div></div>
+      <div class="prose reveal"><p>The pattern is consistent: enter the card on a merchant&#x27;s checkout page, submit, and the payment fails. No OTP challenge arrives. No authorisation completes. An HDFC alert follows, saying the transaction “could not be completed” because it was “declined due to technical reasons”. Six minutes before that first failed charge, HDFC&#x27;s own netbanking listed the card under Active Cards — not blocked, not frozen, not expired.</p><p>Two merchants have recorded payment attempts on this card failing from their side. Command Code, billed through Stripe, sent “We were unable to charge your Visa ending in 0480” — twice, one minute apart, on 31 October. Its own checkout page returned the plainer message: “Your card has been declined.” ChatGPT showed the Plus renewal failing on the same card on 23 November: “Plus plan failed to renew”, the saved Visa marked “Needs update”, ₹1,999.00 due. On 14 December the two sides line up to the minute: the Stripe checkout shows 0480 refused at 08:39, and HDFC&#x27;s own alert is timestamped 8:39 AM.</p><p>Only one alert in the mailbox named anything specific: on 2 November it blamed “incorrect CVV or Expiry Date” for a saved card that had not changed. Every alert copied into this record blames “technical reasons”. Six weeks separate the first alert from the last, and the wording has not improved.</p><div class="asks reveal"><h4>What would fix it</h4><ol><li>A decline reason code for each failed authorisation (not “technical reasons”).</li><li>Confirmation that online / international e-commerce is enabled on card 0480.</li><li>A written statement of what changed on the account in October 2026.</li><li>A working card, or an honest statement that this card cannot be used online.</li></ol></div></div>
       <div class="facts reveal"><h4>At a glance</h4><dl><div><dt>Card</dt><dd>HDFC Bank Visa debit ···· 0480</dd></div><div><dt>First recorded decline</dt><dd>31 October 2026</dd></div><div><dt>Latest bank alert</dt><dd>14 December 2026</dd></div><div><dt>Bank&#x27;s stated reason</dt><dd>“declined due to technical reasons”</dd></div><div><dt>Merchant&#x27;s stated reason</dt><dd>“unable to charge your Visa ending in 0480”</dd></div><div><dt>Checkout response</dt><dd>“Your card has been declined”</dd></div><div><dt>Reason codes received</dt><dd>none</dd></div></dl></div>
     </div>
   </div>
@@ -107,7 +107,7 @@
       </div>
     </div>
     <div class="issue-body">
-      <div class="prose reveal"><p>UPI onboarding matches the mobile number against the bank&#x27;s records. On this number, ending 8477, both Google Pay and FamPay fail at that step. Google Pay&#x27;s dialog asks whether the SIM belongs to the number linked to the bank and suggests activating mobile banking — on an account where mobile banking is already active, a status the bank has not confirmed in writing.</p><p>The bank&#x27;s side disagreees. At the same minute as the Google Pay failure, HDFC sent: “UPI Registration Initiated! By Google Pay for your Bank A/c. You will receive your UPI address shortly.” The address never arrives, and the app still cannot see an account behind the number.</p><p>That is the contradiction worth resolving: the bank acknowledges a registration request from Google Pay, and Google Pay is told no such account exists. Both cannot be right.</p><div class="asks reveal"><h4>What would fix it</h4><ol><li>Re-register the account behind number ···· 8477 in HDFC&#x27;s UPI mapping.</li><li>Confirm whether the account is flagged, delinked or mapped to a stale record.</li><li>A UPI address that survives a fresh registration attempt in Google Pay.</li></ol></div></div>
+      <div class="prose reveal"><p>UPI onboarding matches the mobile number against the bank&#x27;s records. On this number, ending 8477, both Google Pay and FamPay fail at that step. Google Pay&#x27;s dialog asks whether the SIM belongs to the number linked to the bank and suggests activating mobile banking — on an account where mobile banking is already active, a status the bank has not confirmed in writing. HDFC&#x27;s own email says the number ending 8477 was updated on the account and would be active within hours.</p><p>The bank&#x27;s side disagreees. At the same minute as the Google Pay failure, HDFC sent: “UPI Registration Initiated! By Google Pay for your Bank A/c. You will receive your UPI address shortly.” The address never arrives, and the app still cannot see an account behind the number.</p><p>That is the contradiction worth resolving: the bank acknowledges a registration request from Google Pay, and Google Pay is told no such account exists. Both cannot be right.</p><div class="asks reveal"><h4>What would fix it</h4><ol><li>Re-register the account behind number ···· 8477 in HDFC&#x27;s UPI mapping.</li><li>Confirm whether the account is flagged, delinked or mapped to a stale record.</li><li>A UPI address that survives a fresh registration attempt in Google Pay.</li></ol></div></div>
       <div class="facts reveal"><h4>At a glance</h4><dl><div><dt>UPI-linked number</dt><dd>+91 77968 08477 (···· 8477)</dd></div><div><dt>Google Pay</dt><dd>“Could not find account”</dd></div><div><dt>FamPay</dt><dd>“No HDFC Bank account found”</dd></div><div><dt>HDFC SMS</dt><dd>“UPI Registration Initiated! By Google Pay”</dd></div><div><dt>UPI address delivered</dt><dd>not received — the apps still cannot find the account</dd></div><div><dt>Bank-side status</dt><dd>account active (credit alerts); mobile-banking status not stated by the bank</dd></div></dl></div>
     </div>
   </div>
@@ -133,29 +133,11 @@
     <div class="evidence-head reveal">
       <div>
         <h2>Evidence, as received.</h2>
-        <p>Mail copies printed from the inbox, receipts from the merchants, and screenshots captured at the moment of failure. Nothing is retyped or paraphrased.</p>
+        <p>Mail copies printed from the inbox, merchant receipts, and screenshots of the account, the apps and the checkouts at the moment of failure. Nothing is retyped or paraphrased.</p>
       </div>
       <a class="bundle-btn" href="files/dossier.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download evidence bundle</a>
     </div>
     <div class="evidence-grid">
-<article class="ev-card reveal">
-  <div class="ev-thumb" data-kind="pdf"><img src="files/thumbs/hdfc-alert-dec14.png" alt="HDFC: “Payment Unsuccessful” — 14 Dec 2026 — first page" loading="lazy"></div>
-  <div class="ev-body">
-    <div class="ev-meta"><span>14 Dec 2026</span></div>
-    <h3>HDFC: “Payment Unsuccessful” — 14 Dec 2026</h3>
-    <p>The bank confirms the decline and calls it technical. Footer: “Call us: 1800 1600 or 1800 2600”.</p>
-    <div class="ev-links"><a href="files/hdfc-alert-dec14.pdf" target="_blank" rel="noopener">Open PDF</a><a href="files/hdfc-alert-dec14.pdf" download>Download</a></div>
-  </div>
-</article>
-<article class="ev-card reveal">
-  <div class="ev-thumb" data-kind="pdf"><img src="files/thumbs/hdfc-alert-nov23.png" alt="HDFC: “Payment Unsuccessful” — 23 Nov 2026 — first page" loading="lazy"></div>
-  <div class="ev-body">
-    <div class="ev-meta"><span>23 Nov 2026</span></div>
-    <h3>HDFC: “Payment Unsuccessful” — 23 Nov 2026</h3>
-    <p>Byte-identical alert text, three weeks earlier (23 Nov 1:16 AM vs 14 Dec 8:39 AM). Neither email names a merchant or an amount.</p>
-    <div class="ev-links"><a href="files/hdfc-alert-nov23.pdf" target="_blank" rel="noopener">Open PDF</a><a href="files/hdfc-alert-nov23.pdf" download>Download</a></div>
-  </div>
-</article>
 <article class="ev-card reveal">
   <div class="ev-thumb" data-kind="pdf"><img src="files/thumbs/commandcode-oct31.png" alt="Command Code: ₹1,099 charge unsuccessful — 31 Oct 2026 — first page" loading="lazy"></div>
   <div class="ev-body">
@@ -163,6 +145,24 @@
     <h3>Command Code: ₹1,099 charge unsuccessful — 31 Oct 2026</h3>
     <p>Merchant-side record: two failed attempts, one minute apart, card ending 0480.</p>
     <div class="ev-links"><a href="files/commandcode-oct31.pdf" target="_blank" rel="noopener">Open PDF</a><a href="files/commandcode-oct31.pdf" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/card-hdfc-0480-active-oct31.png" alt="HDFC NetBanking: 0480 listed under Active Cards" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>31 Oct 2026</span></div>
+    <h3>HDFC NetBanking: 0480 listed under Active Cards</h3>
+    <p>Six minutes before the first documented failed charge, HDFC&#x27;s own netbanking shows “VISA Millennia Debit Card ···· 0480” under Active Cards, linked to the account. First four PAN digits and linked-account digits are masked in this copy.</p>
+    <div class="ev-links"><a href="files/card-hdfc-0480-active-oct31.png" class="js-lightbox" data-cap="HDFC NetBanking: 0480 listed under Active Cards">View full size</a><a href="files/card-hdfc-0480-active-oct31.png" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/card-stripe-declined-oct31.png" alt="Stripe checkout: “Your card has been declined”" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>31 Oct 2026</span><span class="amount">₹1,099.00</span></div>
+    <h3>Stripe checkout: “Your card has been declined”</h3>
+    <p>Captured 01:07 on 31 Oct — the earlier attempt that day, about 13 hours before the 2:11/2:12 PM failed-payment emails. Card number, expiry and security code are masked in this copy; the last four digits are left visible.</p>
+    <div class="ev-links"><a href="files/card-stripe-declined-oct31.png" class="js-lightbox" data-cap="Stripe checkout: “Your card has been declined”">View full size</a><a href="files/card-stripe-declined-oct31.png" download>Download</a></div>
   </div>
 </article>
 <article class="ev-card reveal">
@@ -175,12 +175,39 @@
   </div>
 </article>
 <article class="ev-card reveal">
-  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/card-stripe-declined-oct31.png" alt="Stripe checkout: “Your card has been declined”" loading="lazy"></div>
+  <div class="ev-thumb" data-kind="pdf"><img src="files/thumbs/hdfc-alert-nov23.png" alt="HDFC: “Payment Unsuccessful” — 23 Nov 2026 — first page" loading="lazy"></div>
   <div class="ev-body">
-    <div class="ev-meta"><span>31 Oct 2026</span><span class="amount">₹1,099.00</span></div>
-    <h3>Stripe checkout: “Your card has been declined”</h3>
-    <p>Captured 01:07 on 31 Oct — the earlier attempt that day, about 13 hours before the 2:11/2:12 PM failed-payment emails. Card number, expiry and security code are masked in this copy; the last four digits are left visible.</p>
-    <div class="ev-links"><a href="files/card-stripe-declined-oct31.png" class="js-lightbox" data-cap="Stripe checkout: “Your card has been declined”">View full size</a><a href="files/card-stripe-declined-oct31.png" download>Download</a></div>
+    <div class="ev-meta"><span>23 Nov 2026</span></div>
+    <h3>HDFC: “Payment Unsuccessful” — 23 Nov 2026</h3>
+    <p>Byte-identical alert text, three weeks earlier (23 Nov 1:16 AM vs 14 Dec 8:39 AM). Neither email names a merchant or an amount.</p>
+    <div class="ev-links"><a href="files/hdfc-alert-nov23.pdf" target="_blank" rel="noopener">Open PDF</a><a href="files/hdfc-alert-nov23.pdf" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/card-stripe-declined-dec14.png" alt="Stripe checkout: card 0480 declined again — 14 Dec" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>14 Dec 2026</span><span class="amount">₹130.71</span></div>
+    <h3>Stripe checkout: card 0480 declined again — 14 Dec</h3>
+    <p>The merchant side of the 14 December failure, at the same minute HDFC&#x27;s alert went out: saved Visa Debit ···· 0480, ₹130.71, “Your card has been declined.” The Stripe session token in the address bar is masked.</p>
+    <div class="ev-links"><a href="files/card-stripe-declined-dec14.png" class="js-lightbox" data-cap="Stripe checkout: card 0480 declined again — 14 Dec">View full size</a><a href="files/card-stripe-declined-dec14.png" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="pdf"><img src="files/thumbs/hdfc-alert-dec14.png" alt="HDFC: “Payment Unsuccessful” — 14 Dec 2026 — first page" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>14 Dec 2026</span></div>
+    <h3>HDFC: “Payment Unsuccessful” — 14 Dec 2026</h3>
+    <p>The bank confirms the decline and calls it technical. Footer: “Call us: 1800 1600 or 1800 2600”.</p>
+    <div class="ev-links"><a href="files/hdfc-alert-dec14.pdf" target="_blank" rel="noopener">Open PDF</a><a href="files/hdfc-alert-dec14.pdf" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/hdfc-mobile-8477-registered-sep24.png" alt="HDFC email: the number ending 8477 is on record" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>Sep 2026 · header cropped</span></div>
+    <h3>HDFC email: the number ending 8477 is on record</h3>
+    <p>“Your mobile number XXXXXXXX8477 … updated for Customer ID … and will be active in our system in the next 3-4 hours.” The email header is cropped out of the frame, so the date comes from the screenshot rather than from the message; the Customer ID is masked.</p>
+    <div class="ev-links"><a href="files/hdfc-mobile-8477-registered-sep24.png" class="js-lightbox" data-cap="HDFC email: the number ending 8477 is on record">View full size</a><a href="files/hdfc-mobile-8477-registered-sep24.png" download>Download</a></div>
   </div>
 </article>
 <article class="ev-card reveal">
@@ -202,15 +229,6 @@
   </div>
 </article>
 <article class="ev-card reveal">
-  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/upi-gpay-hdfc-registration-sms.png" alt="HDFC SMS: “UPI Registration Initiated! By Google Pay”" loading="lazy"></div>
-  <div class="ev-body">
-    <div class="ev-meta"><span>Dec 2026 · undated</span></div>
-    <h3>HDFC SMS: “UPI Registration Initiated! By Google Pay”</h3>
-    <p>The timestamp reads “Today 2:00 PM”, the same minute as the Google Pay failure. No calendar date is visible on screen.</p>
-    <div class="ev-links"><a href="files/upi-gpay-hdfc-registration-sms.jpg" class="js-lightbox" data-cap="HDFC SMS: “UPI Registration Initiated! By Google Pay”">View full size</a><a href="files/upi-gpay-hdfc-registration-sms.jpg" download>Download</a></div>
-  </div>
-</article>
-<article class="ev-card reveal">
   <div class="ev-thumb" data-kind="img"><img src="files/thumbs/upi-gpay-sim-number.png" alt="Google Pay: SIM and number selection (+91 77968 08477)" loading="lazy"></div>
   <div class="ev-body">
     <div class="ev-meta"><span>Dec 2026 · undated</span></div>
@@ -226,6 +244,15 @@
     <h3>Google Pay: “Sending SMSes…” during UPI verification</h3>
     <p>The step before the failure: UPI&#x27;s SMS-based account discovery.</p>
     <div class="ev-links"><a href="files/upi-gpay-sending-smses.jpg" class="js-lightbox" data-cap="Google Pay: “Sending SMSes…” during UPI verification">View full size</a><a href="files/upi-gpay-sending-smses.jpg" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/upi-gpay-hdfc-registration-sms.png" alt="HDFC SMS: “UPI Registration Initiated! By Google Pay”" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>Dec 2026 · undated</span></div>
+    <h3>HDFC SMS: “UPI Registration Initiated! By Google Pay”</h3>
+    <p>The timestamp reads “Today 2:00 PM”, the same minute as the Google Pay failure. No calendar date is visible on screen.</p>
+    <div class="ev-links"><a href="files/upi-gpay-hdfc-registration-sms.jpg" class="js-lightbox" data-cap="HDFC SMS: “UPI Registration Initiated! By Google Pay”">View full size</a><a href="files/upi-gpay-hdfc-registration-sms.jpg" download>Download</a></div>
   </div>
 </article></div>
   </div>
@@ -273,6 +300,11 @@
   <div class="tl-dot"></div>
   <div class="tl-main"><strong>ChatGPT Plus renewal fails</strong><span class="tl-tag">Merchant</span><span>“Plus plan failed to renew”, Visa ···· 0480 marked “Needs update”, ₹1,999.00 due (dashboard captured 09:15, about eight hours after the 1:16 AM alert).</span></div>
 </div>
+<div class="tl-row reveal">
+  <div class="tl-date">14 Dec 2026</div>
+  <div class="tl-dot"></div>
+  <div class="tl-main"><strong>Command Code checkout: 0480 declined again</strong><span class="tl-tag">Merchant</span><span>Stripe Link refused the saved Visa Debit ···· 0480 at 08:39 for ₹130.71 — the same minute HDFC sent its alert.</span></div>
+</div>
 <div class="tl-row bank reveal">
   <div class="tl-date">14 Dec 2026</div>
   <div class="tl-dot"></div>
@@ -310,7 +342,7 @@
           <div><dt>Support printed</dt><dd>1800 1600</dd></div>
           <div><dt>First failure</dt><dd>31 Oct 2026</dd></div>
           <div><dt>Last failure</dt><dd>14 Dec 2026</dd></div>
-          <div><dt>Evidence items</dt><dd>10</dd></div>
+          <div><dt>Evidence items</dt><dd>13</dd></div>
           <div><dt>Record updated</dt><dd>28 December 2026</dd></div>
         </dl>
       </div>
@@ -334,6 +366,6 @@
   <img id="lbImg" alt="">
   <div class="cap" id="lbCap"></div>
 </div>
-<script defer src="assets/app.js?v=1798448966"></script>
+<script defer src="assets/app.js?v=1798449446"></script>
 </body>
 </html>
