@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/base.css?v=1798448223">
+<link rel="stylesheet" href="assets/base.css?v=1798448610">
 <script>(function(){var t=localStorage.getItem('hdl-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);})();</script>
 <script defer src="https://rybbit.aicorelab.in/api/script.js" data-site-id="4"></script>
 <script defer src="https://umami.aicorelab.in/script.js" data-website-id="f1bac789-1f94-41b4-9701-799dd778fb91"></script>
@@ -71,7 +71,7 @@
         <div class="case-row"><span>Debit card</span><strong class="bad">Visa ···· 0480</strong></div>
         <div class="case-row"><span>UPI number</span><strong class="bad">···· 8477</strong></div>
         <div class="case-row"><span>Support line</span><strong>1800 1600</strong></div>
-        <div class="case-row"><span>Decline alerts</span><strong>7</strong></div>
+        <div class="case-row"><span>Decline alerts</span><strong>6</strong></div>
         <div class="case-row"><span>Merchant failures</span><strong>2</strong></div>
         <div class="case-row"><span>Evidence items</span><strong>10</strong></div>
         <p class="case-foot">Everything here comes from HDFC's own emails, merchant receipts, or the device screenshots attached below. No claim is made beyond the record.</p>
@@ -92,7 +92,7 @@
       </div>
     </div>
     <div class="issue-body">
-      <div class="prose reveal"><p>The pattern is consistent: enter the card on a merchant&#x27;s checkout page, submit, and the payment fails. No OTP challenge arrives. No authorisation completes. Within minutes an HDFC alert lands saying the transaction “could not be completed” because it was “declined due to technical reasons”.</p><p>Two merchants have independently recorded the same failure from their side. Command Code, billed through Stripe, sent “We were unable to charge your Visa ending in 0480” — twice, one minute apart, on 31 October. Its own checkout page returned the plainer message: “Your card has been declined.” ChatGPT showed the Plus renewal failing on the same card on 23 November: “Plus plan failed to renew”, the saved Visa marked “Needs update”, ₹1,999.00 due.</p><p>No alert has ever named a reason the cardholder can act on. One, on 2 November, blamed “incorrect CVV or Expiry Date” for a saved card that had not changed. The rest blame “technical reasons”. Seven weeks separate the first alert from the last, and the wording has not improved.</p><div class="asks reveal"><h4>What would fix it</h4><ol><li>A decline reason code for each failed authorisation (not “technical reasons”).</li><li>Confirmation that online / international e-commerce is enabled on card 0480.</li><li>A written statement of what changed on the account in October 2026.</li><li>A working card, or an honest statement that this card cannot be used online.</li></ol></div></div>
+      <div class="prose reveal"><p>The pattern is consistent: enter the card on a merchant&#x27;s checkout page, submit, and the payment fails. No OTP challenge arrives. No authorisation completes. Within minutes an HDFC alert lands saying the transaction “could not be completed” because it was “declined due to technical reasons”.</p><p>Two merchants have independently recorded the same failure from their side. Command Code, billed through Stripe, sent “We were unable to charge your Visa ending in 0480” — twice, one minute apart, on 31 October. Its own checkout page returned the plainer message: “Your card has been declined.” ChatGPT showed the Plus renewal failing on the same card on 23 November: “Plus plan failed to renew”, the saved Visa marked “Needs update”, ₹1,999.00 due.</p><p>No alert has ever named a reason the cardholder can act on. One, on 2 November, blamed “incorrect CVV or Expiry Date” for a saved card that had not changed. The rest blame “technical reasons”. Six weeks separate the first alert from the last, and the wording has not improved.</p><div class="asks reveal"><h4>What would fix it</h4><ol><li>A decline reason code for each failed authorisation (not “technical reasons”).</li><li>Confirmation that online / international e-commerce is enabled on card 0480.</li><li>A written statement of what changed on the account in October 2026.</li><li>A working card, or an honest statement that this card cannot be used online.</li></ol></div></div>
       <div class="facts reveal"><h4>At a glance</h4><dl><div><dt>Card</dt><dd>HDFC Bank Visa debit ···· 0480</dd></div><div><dt>First recorded decline</dt><dd>31 October 2026</dd></div><div><dt>Latest bank alert</dt><dd>14 December 2026</dd></div><div><dt>Bank&#x27;s stated reason</dt><dd>“declined due to technical reasons”</dd></div><div><dt>Merchant&#x27;s stated reason</dt><dd>“unable to charge your Visa ending in 0480”</dd></div><div><dt>Checkout response</dt><dd>“Your card has been declined”</dd></div><div><dt>Reason codes received</dt><dd>none</dd></div></dl></div>
     </div>
   </div>
@@ -234,7 +234,7 @@
 <section class="tl-block">
   <div class="wrap">
     <div class="tl-head reveal">
-      <h2>Seven weeks, the same answer.</h2>
+      <h2>Six weeks, the same answer.</h2>
       <p>Every entry is a dated email or receipt.</p>
     </div>
     <div class="timeline">
@@ -276,20 +276,21 @@
 <div class="tl-row bank reveal">
   <div class="tl-date">14 Dec 2026</div>
   <div class="tl-dot"></div>
-  <div class="tl-main"><strong>HDFC alert: declined</strong><span class="tl-tag">Bank</span><span>Seven weeks after the first failure, still “technical reasons”.</span></div>
+  <div class="tl-main"><strong>HDFC alert: declined</strong><span class="tl-tag">Bank</span><span>Six weeks after the first failure, still “technical reasons”.</span></div>
 </div></div>
   </div>
 </section>
 
-<section class="calls-block">
+<section class="calls-block" id="supportline">
   <div class="wrap">
     <div class="tl-head reveal">
       <h2>The support line.</h2>
       <p>Attempts to reach a human on 1800 1600.</p>
     </div>
-    <div class="calls reveal"><table>
-<thead><tr><th>Date</th><th>Number dialled</th><th>Result</th></tr></thead>
-<tbody><tr><td colspan="3" class="empty">Call attempts to the support line are being added to this record as they are made.</td></tr></tbody></table></div>
+    <div class="calls-empty reveal">
+  <p class="calls-empty-k">Call log · incomplete</p>
+  <p>Dated call attempts and callback references are still being gathered, so nothing is listed here yet. When a call is logged with a time, a number and a result, it goes on this list — not before. Until then, issue 03 rests on HDFC&#x27;s own emails, which print the number and never answer a request.</p>
+</div>
   </div>
 </section>
 
@@ -333,6 +334,6 @@
   <img id="lbImg" alt="">
   <div class="cap" id="lbCap"></div>
 </div>
-<script defer src="assets/app.js?v=1798448223"></script>
+<script defer src="assets/app.js?v=1798448610"></script>
 </body>
 </html>
