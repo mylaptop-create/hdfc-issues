@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HDFC Issue Log — a documented customer file</title>
+<meta name="description" content="Three unresolved HDFC Bank failures on one account: a debit card that declines, a UPI account the apps cannot find, and a support line that never answers.">
+<link rel="canonical" href="https://hdfcissue.aicorelab.in/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0e10" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HDFC Issue Log">
+<meta property="og:title" content="HDFC Issue Log — a documented customer file">
+<meta property="og:description" content="Three unresolved HDFC Bank failures on one account: a debit card that declines, a UPI account the apps cannot find, and a support line that never answers.">
+<meta property="og:url" content="https://hdfcissue.aicorelab.in/">
+<meta property="og:image" content="https://hdfcissue.aicorelab.in/og-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three unresolved HDFC failures on one account.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HDFC Issue Log — a documented customer file">
+<meta name="twitter:description" content="Three unresolved HDFC Bank failures on one account: a debit card that declines, a UPI account the apps cannot find, and a support line that never answers.">
+<meta name="twitter:image" content="https://hdfcissue.aicorelab.in/og-card.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b4232c'/%3E%3Ctext x='16' y='23' font-size='18' font-family='Georgia,serif' fill='%23fff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css?v=1798447623">
+<script>(function(){var t=localStorage.getItem('hdl-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);})();</script>
+<script defer src="https://rybbit.aicorelab.in/api/script.js" data-site-id="4"></script>
+<script defer src="https://umami.aicorelab.in/script.js" data-website-id="f1bac789-1f94-41b4-9701-799dd778fb91"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="HDFC Issue Log home">
+      <span class="mark">H</span>
+      <span>HDFC Issue Log<br><small>case file</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#card" data-nav="card">Debit card</a><a href="#upi" data-nav="upi">UPI linkage</a><a href="#support" data-nav="support">Support line</a><a href="#evidence" data-nav="evidence">Evidence</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Switch colour theme" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path id="themeIcon" d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker">Customer file · Oct–Dec 2026</span>
+        <h1 class="display">Three failures HDFC keeps calling <em>“technical reasons.”</em></h1>
+        <p class="standfirst">A debit card that declines on every online payment. A UPI account the apps refuse to find. A toll-free support line that never connects. This is the record, not the complaint.</p>
+        <div class="byline">
+          <span>Compiled by Yash Tathe · Pune, Maharashtra</span>
+          <span>Updated 28 December 2026</span>
+          <span class="live-dot"><i></i>Open &amp; unresolved</span>
+        </div>
+      </div>
+      <aside class="case-card reveal" aria-label="Case summary">
+        <header><span>Case reference</span><b>HDFC–2026–12</b></header>
+        <div class="case-row"><span>Debit card</span><strong class="bad">Visa ···· 0480</strong></div>
+        <div class="case-row"><span>UPI number</span><strong class="bad">···· 8477</strong></div>
+        <div class="case-row"><span>Support line</span><strong>1800 1600</strong></div>
+        <div class="case-row"><span>Decline alerts</span><strong>7</strong></div>
+        <div class="case-row"><span>Merchant failures</span><strong>2</strong></div>
+        <div class="case-row"><span>Evidence items</span><strong>9</strong></div>
+        <p class="case-foot">Everything here comes from HDFC's own emails, merchant receipts, or the device screenshots attached below. No claim is made beyond the record.</p>
+      </aside>
+    </div>
+    <div class="jump" aria-label="Jump to issue"><a href="#card"><b>01</b>Debit card</a><a href="#upi"><b>02</b>UPI linkage</a><a href="#support"><b>03</b>Support line</a></div>
+  </section>
+</div>
+
+
+<section class="issue" id="card">
+  <div class="wrap">
+    <div class="issue-head reveal">
+      <div class="issue-num">01<small>Issue</small></div>
+      <div class="issue-title">
+        <h2>The card declines. Every time.</h2>
+        <p class="lede">HDFC Bank Visa debit card ending 0480 is refused at checkout. The bank&#x27;s own alert calls it a “technical reason” and asks me to try again. I have been trying again since October.</p>
+      </div>
+    </div>
+    <div class="issue-body">
+      <div class="prose reveal"><p>The pattern is consistent: enter the card on a merchant&#x27;s checkout page, submit, and the payment fails. No OTP challenge arrives. No authorisation completes. Within minutes an HDFC alert lands saying the transaction “could not be completed” because it was “declined due to technical reasons”.</p><p>Two merchants have independently recorded the same failure from their side. Command Code, billed through Stripe, sent “We were unable to charge your Visa ending in 0480” — twice, one minute apart, on 31 October. ChatGPT showed the Plus renewal failing on the same card on 23 November: “Plus plan failed to renew”, the saved Visa marked “Needs update”, ₹1,999.00 due.</p><p>No alert has ever named a reason the cardholder can act on. One, on 2 November, blamed “incorrect CVV or Expiry Date” for a saved card that had not changed. The rest blame “technical reasons”. Seven weeks separate the first alert from the last, and the wording has not improved.</p><div class="asks reveal"><h4>What would fix it</h4><ol><li>A decline reason code for each failed authorisation (not “technical reasons”).</li><li>Confirmation that online / international e-commerce is enabled on card 0480.</li><li>A written statement of what changed on the account in October 2026.</li><li>A working card, or an honest statement that this card cannot be used online.</li></ol></div></div>
+      <div class="facts reveal"><h4>At a glance</h4><dl><div><dt>Card</dt><dd>HDFC Bank Visa debit ···· 0480</dd></div><div><dt>First recorded decline</dt><dd>31 October 2026</dd></div><div><dt>Latest bank alert</dt><dd>14 December 2026</dd></div><div><dt>Bank&#x27;s stated reason</dt><dd>“declined due to technical reasons”</dd></div><div><dt>Merchant&#x27;s stated reason</dt><dd>“unable to charge your Visa ending in 0480”</dd></div><div><dt>Reason codes received</dt><dd>none</dd></div></dl></div>
+    </div>
+  </div>
+</section>
+<section class="issue" id="upi">
+  <div class="wrap">
+    <div class="issue-head reveal">
+      <div class="issue-num">02<small>Issue</small></div>
+      <div class="issue-title">
+        <h2>The apps can&#x27;t find the account.</h2>
+        <p class="lede">Google Pay ends its linking flow with “Could not find account”. FamPay is blunter: “No HDFC Bank account found”, linked to +91 ******8477. HDFC&#x27;s own SMS says the UPI registration was initiated.</p>
+      </div>
+    </div>
+    <div class="issue-body">
+      <div class="prose reveal"><p>UPI onboarding matches the mobile number against the bank&#x27;s records. On this number, ending 8477, both Google Pay and FamPay fail at that step. Google Pay&#x27;s dialog asks whether the SIM belongs to the number linked to the bank and suggests activating mobile banking — on an account where mobile banking is already active.</p><p>The bank&#x27;s side disagreees. At the same minute as the Google Pay failure, HDFC sent: “UPI Registration Initiated! By Google Pay for your Bank A/c. You will receive your UPI address shortly.” The address never arrives, and the app still cannot see an account behind the number.</p><p>That is the contradiction worth resolving: the bank acknowledges a registration request from Google Pay, and Google Pay is told no such account exists. Both cannot be right.</p><div class="asks reveal"><h4>What would fix it</h4><ol><li>Re-register the account behind number ···· 8477 in HDFC&#x27;s UPI mapping.</li><li>Confirm whether the account is flagged, delinked or mapped to a stale record.</li><li>A UPI address that survives a fresh registration attempt in Google Pay.</li></ol></div></div>
+      <div class="facts reveal"><h4>At a glance</h4><dl><div><dt>UPI-linked number</dt><dd>+91 77968 08477 (···· 8477)</dd></div><div><dt>Google Pay</dt><dd>“Could not find account”</dd></div><div><dt>FamPay</dt><dd>“No HDFC Bank account found”</dd></div><div><dt>HDFC SMS</dt><dd>“UPI Registration Initiated! By Google Pay”</dd></div><div><dt>UPI address delivered</dt><dd>never arrived</dd></div><div><dt>Bank-side status</dt><dd>account active, mobile banking on</dd></div></dl></div>
+    </div>
+  </div>
+</section>
+<section class="issue" id="support">
+  <div class="wrap">
+    <div class="issue-head reveal">
+      <div class="issue-num">03<small>Issue</small></div>
+      <div class="issue-title">
+        <h2>1800 1600 never answers.</h2>
+        <p class="lede">The number HDFC prints inside its own decline emails — 1800 1600 — does not connect. The channel that is supposed to resolve the first two failures is the third failure.</p>
+      </div>
+    </div>
+    <div class="issue-body">
+      <div class="prose reveal"><p>Every “Payment Unsuccessful” alert closes with the same footer: “Call us: 1800 1600 or 1800 2600 (India-wide)”. Calling 1800 1600 does not reach a human — the line drops or loops without an agent.</p><p>That leaves a circular situation: the card can only be fixed by support, and support cannot be reached. The same footer prints a fraud-reporting line, 1800 258 6161, which does answer — which suggests the toll-free routing, not the bank&#x27;s staffing, is what is broken.</p><p>A grievance that cannot be filed is not a grievance that has been answered. The call attempts below are the part of this record I am still completing.</p><div class="asks reveal"><h4>What would fix it</h4><ol><li>A callback from a number that works, on a recorded line.</li><li>Written confirmation that 1800 1600 is operational, or that it is not.</li><li>A named grievance officer and a reference number for this file.</li></ol></div></div>
+      <div class="facts reveal"><h4>At a glance</h4><dl><div><dt>Number printed by HDFC</dt><dd>1800 1600</dd></div><div><dt>Alternate printed number</dt><dd>1800 2600 (India-wide)</dd></div><div><dt>Fraud reporting line</dt><dd>1800 258 6161</dd></div><div><dt>Observed result</dt><dd>no connection, no agent, no callback</dd></div><div><dt>Call log</dt><dd>being completed</dd></div></dl></div>
+    </div>
+  </div>
+</section>
+
+<section class="evidence-block" id="evidence">
+  <div class="wrap">
+    <div class="evidence-head reveal">
+      <div>
+        <h2>Evidence, as received.</h2>
+        <p>Mail copies printed from the inbox, receipts from the merchants, and screenshots captured at the moment of failure. Nothing is retyped or paraphrased.</p>
+      </div>
+      <a class="bundle-btn" href="files/dossier.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download evidence bundle</a>
+    </div>
+    <div class="evidence-grid">
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="pdf"><img src="files/thumbs/hdfc-alert-dec14.png" alt="HDFC: “Payment Unsuccessful” — 14 Dec 2026 — first page" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>14 Dec 2026</span></div>
+    <h3>HDFC: “Payment Unsuccessful” — 14 Dec 2026</h3>
+    <p>The bank confirms the decline and calls it technical. Footer: “Call us: 1800 1600 or 1800 2600”.</p>
+    <div class="ev-links"><a href="files/hdfc-alert-dec14.pdf" target="_blank" rel="noopener">Open PDF</a><a href="files/hdfc-alert-dec14.pdf" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="pdf"><img src="files/thumbs/hdfc-alert-nov23.png" alt="HDFC: “Payment Unsuccessful” — 23 Nov 2026 — first page" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>23 Nov 2026</span></div>
+    <h3>HDFC: “Payment Unsuccessful” — 23 Nov 2026</h3>
+    <p>Identical alert, three weeks earlier. Proof the failure repeats rather than resolves.</p>
+    <div class="ev-links"><a href="files/hdfc-alert-nov23.pdf" target="_blank" rel="noopener">Open PDF</a><a href="files/hdfc-alert-nov23.pdf" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="pdf"><img src="files/thumbs/commandcode-oct31.png" alt="Command Code: ₹1,099 charge unsuccessful — 31 Oct 2026 — first page" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>31 Oct 2026</span><span class="amount">₹1,099.00</span></div>
+    <h3>Command Code: ₹1,099 charge unsuccessful — 31 Oct 2026</h3>
+    <p>Merchant-side record: two failed attempts, one minute apart, card ending 0480.</p>
+    <div class="ev-links"><a href="files/commandcode-oct31.pdf" target="_blank" rel="noopener">Open PDF</a><a href="files/commandcode-oct31.pdf" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/card-chatgpt-needs-update.png" alt="ChatGPT Plus: renewal failed, card 0480 “Needs update”" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>23 Nov 2026</span><span class="amount">₹1,999.00</span></div>
+    <h3>ChatGPT Plus: renewal failed, card 0480 “Needs update”</h3>
+    <p>A third merchant, the same card, the same result: “Plus plan failed to renew”.</p>
+    <div class="ev-links"><a href="files/card-chatgpt-needs-update.png" class="js-lightbox" data-cap="ChatGPT Plus: renewal failed, card 0480 “Needs update”">View full size</a><a href="files/card-chatgpt-needs-update.png" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/upi-fampay-no-account.png" alt="FamPay: “No HDFC Bank account found”" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>Dec 2026</span></div>
+    <h3>FamPay: “No HDFC Bank account found”</h3>
+    <p>The linking flow ends on this number with no account behind it.</p>
+    <div class="ev-links"><a href="files/upi-fampay-no-account.jpg" class="js-lightbox" data-cap="FamPay: “No HDFC Bank account found”">View full size</a><a href="files/upi-fampay-no-account.jpg" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/upi-gpay-could-not-find-account.png" alt="Google Pay: “Could not find account”" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>Dec 2026</span></div>
+    <h3>Google Pay: “Could not find account”</h3>
+    <p>GPay suggests activating mobile banking — which is already active on the account.</p>
+    <div class="ev-links"><a href="files/upi-gpay-could-not-find-account.jpg" class="js-lightbox" data-cap="Google Pay: “Could not find account”">View full size</a><a href="files/upi-gpay-could-not-find-account.jpg" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/upi-gpay-hdfc-registration-sms.png" alt="HDFC SMS: “UPI Registration Initiated! By Google Pay”" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>Dec 2026</span></div>
+    <h3>HDFC SMS: “UPI Registration Initiated! By Google Pay”</h3>
+    <p>Sent at 2:00 PM, the same minute as the failure: the bank saw the request and says an address is coming.</p>
+    <div class="ev-links"><a href="files/upi-gpay-hdfc-registration-sms.jpg" class="js-lightbox" data-cap="HDFC SMS: “UPI Registration Initiated! By Google Pay”">View full size</a><a href="files/upi-gpay-hdfc-registration-sms.jpg" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/upi-gpay-sim-number.png" alt="Google Pay: SIM and number selection (+91 77968 08477)" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>Dec 2026</span></div>
+    <h3>Google Pay: SIM and number selection (+91 77968 08477)</h3>
+    <p>The number the bank and the apps are arguing about, mid-flow.</p>
+    <div class="ev-links"><a href="files/upi-gpay-sim-number.jpg" class="js-lightbox" data-cap="Google Pay: SIM and number selection (+91 77968 08477)">View full size</a><a href="files/upi-gpay-sim-number.jpg" download>Download</a></div>
+  </div>
+</article>
+<article class="ev-card reveal">
+  <div class="ev-thumb" data-kind="img"><img src="files/thumbs/upi-gpay-sending-smses.png" alt="Google Pay: “Sending SMSes…” during UPI verification" loading="lazy"></div>
+  <div class="ev-body">
+    <div class="ev-meta"><span>Dec 2026</span></div>
+    <h3>Google Pay: “Sending SMSes…” during UPI verification</h3>
+    <p>The step before the failure: UPI&#x27;s SMS-based account discovery.</p>
+    <div class="ev-links"><a href="files/upi-gpay-sending-smses.jpg" class="js-lightbox" data-cap="Google Pay: “Sending SMSes…” during UPI verification">View full size</a><a href="files/upi-gpay-sending-smses.jpg" download>Download</a></div>
+  </div>
+</article></div>
+  </div>
+</section>
+
+<section class="tl-block">
+  <div class="wrap">
+    <div class="tl-head reveal">
+      <h2>Seven weeks, the same answer.</h2>
+      <p>Every entry is a dated email or receipt.</p>
+    </div>
+    <div class="timeline">
+<div class="tl-row reveal">
+  <div class="tl-date">31 Oct 2026</div>
+  <div class="tl-dot"></div>
+  <div class="tl-main"><strong>Command Code, ₹1,099 — declined twice</strong><span class="tl-tag">Merchant</span><span>Stripe failed-payment email at 2:11 PM, retry at 2:12 PM. “Unable to charge your Visa ending in 0480.”</span></div>
+</div>
+<div class="tl-row bank reveal">
+  <div class="tl-date">31 Oct 2026</div>
+  <div class="tl-dot"></div>
+  <div class="tl-main"><strong>HDFC alert: transaction declined</strong><span class="tl-tag">Bank</span><span>“Declined due to technical reasons. Please wait for a short while and try the transaction again.”</span></div>
+</div>
+<div class="tl-row bank reveal">
+  <div class="tl-date">02 Nov 2026</div>
+  <div class="tl-dot"></div>
+  <div class="tl-main"><strong>HDFC alert: incorrect CVV / expiry</strong><span class="tl-tag">Bank</span><span>The bank did receive an authorisation attempt — and blamed the card details of a saved, unchanged card.</span></div>
+</div>
+<div class="tl-row bank reveal">
+  <div class="tl-date">03 Nov 2026</div>
+  <div class="tl-dot"></div>
+  <div class="tl-main"><strong>HDFC alert: declined</strong><span class="tl-tag">Bank</span><span>Same wording, same advice, no reason code.</span></div>
+</div>
+<div class="tl-row bank reveal">
+  <div class="tl-date">15 Nov 2026</div>
+  <div class="tl-dot"></div>
+  <div class="tl-main"><strong>HDFC alert: declined</strong><span class="tl-tag">Bank</span><span>Two weeks later, identical result.</span></div>
+</div>
+<div class="tl-row bank reveal">
+  <div class="tl-date">23 Nov 2026</div>
+  <div class="tl-dot"></div>
+  <div class="tl-main"><strong>HDFC alert: declined</strong><span class="tl-tag">Bank</span><span>A different merchant, the same outcome.</span></div>
+</div>
+<div class="tl-row reveal">
+  <div class="tl-date">23 Nov 2026</div>
+  <div class="tl-dot"></div>
+  <div class="tl-main"><strong>ChatGPT Plus renewal fails</strong><span class="tl-tag">Merchant</span><span>“Plus plan failed to renew”, Visa ···· 0480 marked “Needs update”, ₹1,999.00 due.</span></div>
+</div>
+<div class="tl-row bank reveal">
+  <div class="tl-date">14 Dec 2026</div>
+  <div class="tl-dot"></div>
+  <div class="tl-main"><strong>HDFC alert: declined</strong><span class="tl-tag">Bank</span><span>Seven weeks after the first failure, still “technical reasons”.</span></div>
+</div></div>
+  </div>
+</section>
+
+<section class="calls-block">
+  <div class="wrap">
+    <div class="tl-head reveal">
+      <h2>The support line.</h2>
+      <p>Attempts to reach a human on 1800 1600.</p>
+    </div>
+    <div class="calls reveal"><table>
+<thead><tr><th>Date</th><th>Number dialled</th><th>Result</th></tr></thead>
+<tbody><tr><td colspan="3" class="empty">Call attempts to the support line are being added to this record as they are made.</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <div class="closing-inner">
+      <div class="reveal">
+        <h2>Why this file exists.</h2>
+        <p>Support asks for details it already has: the card number, the merchant, the date, the error. This page holds all of it in one link, in the bank's own words, so the next call starts from the record instead of from the beginning.</p>
+        <p class="small">If you are from HDFC Bank and reading this: the answers wanted are listed under each issue. A reference number and a named officer would be a good start.</p>
+      </div>
+      <div class="reveal">
+        <h2>File details</h2>
+        <dl class="contact-list">
+          <div><dt>Card</dt><dd>Visa debit ···· 0480</dd></div>
+          <div><dt>UPI number</dt><dd>···· 8477</dd></div>
+          <div><dt>Support printed</dt><dd>1800 1600</dd></div>
+          <div><dt>First failure</dt><dd>31 Oct 2026</dd></div>
+          <div><dt>Last failure</dt><dd>14 Dec 2026</dd></div>
+          <div><dt>Evidence items</dt><dd>9</dd></div>
+          <div><dt>Record updated</dt><dd>28 December 2026</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand"><span class="mark">H</span><strong>HDFC Issue Log</strong></div>
+    <div class="footer-meta">hdfcissue.aicorelab.in · 28 December 2026</div>
+    <div class="footer-links">
+      <a href="#card">Card</a><a href="#upi">UPI</a><a href="#support">Support</a><a href="#evidence">Evidence</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Evidence preview">
+  <button id="lbClose" aria-label="Close preview">✕</button>
+  <img id="lbImg" alt="">
+  <div class="cap" id="lbCap"></div>
+</div>
+<script defer src="assets/app.js?v=1798447623"></script>
+</body>
+</html>
